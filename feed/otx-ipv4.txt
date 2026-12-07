@@ -1,5 +1,5 @@
 # AlienVault OTX IPv4 Threat Feed
-# Updated UTC: 2026-12-06T22:35:39Z
+# Updated UTC: 2026-12-07T04:15:25Z
 # Entries: 742
 1.116.130.98
 2.26.225.135
